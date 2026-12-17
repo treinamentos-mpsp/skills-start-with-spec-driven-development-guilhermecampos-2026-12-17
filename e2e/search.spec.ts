@@ -89,7 +89,9 @@ test("CA5.1-CA5.3: apresenta sete dias com máximas, mínimas e condições WMO"
   ];
 
   for (let index = 0; index < 7; index += 1) {
-    await expect(entries.nth(index)).toContainText(forecastFixture.daily.time[index]);
+    await expect(entries.nth(index)).toContainText(
+      forecastFixture.daily.time[index],
+    );
     await expect(entries.nth(index)).toContainText(
       `Máx. ${forecastFixture.daily.temperature_2m_max[index]}°C`,
     );
