@@ -98,3 +98,4 @@ describe("fetchWeather", () => {
     await expect(fetchWeather(location)).rejects.toThrow(/500/);
   });
 });
+//comentario inutil
